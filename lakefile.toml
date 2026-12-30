@@ -1,0 +1,27 @@
+name = "acl2-papers-lean4"
+version = "0.1.0"
+defaultTargets = ["AcMachine", "Rectifiers", "PolyRoots", "PolyRootsMore"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "v4.37.1"
+
+# Vectorial model of the three-phase AC machine
+[[lean_lib]]
+name = "AcMachine"
+srcDir = "AcMachine"
+
+# Voltage equations of q-pulse rectifiers
+[[lean_lib]]
+name = "Rectifiers"
+srcDir = "Rectifiers"
+
+# Polynomial coefficients from roots
+[[lean_lib]]
+name = "PolyRoots"
+srcDir = "PolyRoots"
+
+[[lean_lib]]
+name = "PolyRootsMore"
+srcDir = "PolyRoots"

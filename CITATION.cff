@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use these proofs, please cite this repository and the related paper."
+title: "acl2-papers-lean4: Lean 4 versions of the ACL2 books on the three-phase AC machine, q-pulse rectifiers and polynomial coefficients"
+type: software
+license: MIT
+authors:
+  - family-names: Cayuela
+    given-names: "Pablo Oscar"
+    affiliation: "Universidad Tecnológica Nacional, Facultad Regional Córdoba, Argentina"
+references:
+  - type: article
+    title: "Mechanized Verification of Complex-to-Vector Derivations in a Three-Phase AC Machine Model"
+    authors:
+      - family-names: Cayuela
+        given-names: "Pablo Oscar"
+    year: 2026
+    url: "https://arxiv.org/abs/2612.05752"
+  - type: article
+    title: "Mechanized Verification of q-Pulse Rectifier Voltage Equations in ACL2(r): Certified Results and a Refined Roadmap"
+    authors:
+      - family-names: Cayuela
+        given-names: "Pablo Oscar"
+    year: 2026
+    url: "https://arxiv.org/abs/2612.05753"
