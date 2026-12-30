@@ -1,6 +1,6 @@
 name = "acl2-papers-lean4"
 version = "0.1.0"
-defaultTargets = ["AcMachine", "Rectifiers", "PolyRoots", "PolyRootsMore"]
+defaultTargets = ["AcMachine", "Rectifiers", "PolyRoots", "PolyRootsMore", "PolyRootsGeneral"]
 
 [[require]]
 name = "mathlib"
@@ -24,4 +24,8 @@ srcDir = "PolyRoots"
 
 [[lean_lib]]
 name = "PolyRootsMore"
+srcDir = "PolyRoots"
+
+[[lean_lib]]
+name = "PolyRootsGeneral"
 srcDir = "PolyRoots"

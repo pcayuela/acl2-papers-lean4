@@ -44,6 +44,11 @@ leave out.
 - The table is proved to build Mathlib's polynomial `∏ (X - a_i)`, and `elemSym` to
   agree with `Multiset.esymm`.
 - Over an integral domain, the zeros are exactly the given roots.
+- The characteristic polynomial is computed from the traces of the powers for any
+  square matrix over a field of characteristic zero; the ACL2 books cover
+  upper-triangular matrices (`char_poly_from_traces_general`).
+- Every symmetric polynomial is, in a unique way, a polynomial in the elementary ones
+  (`fundamental_theorem_symmetric`). The proof is Mathlib's.
 
 ## A correction to the rectifier table
 
@@ -73,7 +78,6 @@ of the same row is correct.
   derivative of the coenergy at constant currents.
 - The six-phase row of the rectifier table has no theorem of its own: with the
   `Vmax` of the equivalent bridge, as the paper defines it, it is the bridge row.
-- The trace results are for upper-triangular matrices, as in ACL2.
 
 ## Building
 
