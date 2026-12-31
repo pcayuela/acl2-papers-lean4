@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use these proofs, please cite this repository and the related paper."
 title: "acl2-papers-lean4: Lean 4 versions of the ACL2 books on the three-phase AC machine, q-pulse rectifiers and polynomial coefficients"
 type: software
-license: MIT
+license: BSD-3-Clause
 authors:
   - family-names: Cayuela
     given-names: "Pablo Oscar"

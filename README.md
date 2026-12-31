@@ -101,4 +101,4 @@ as validation of the theorems.
 
 ## License
 
-MIT, see [LICENSE](LICENSE).
+BSD 3-Clause, see [LICENSE](LICENSE).
